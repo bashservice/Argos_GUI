@@ -61,7 +61,8 @@ Aplikacja działa w trzech głównych trybach w interfejsie graficznym (`napisy_
 
 Projekt jest przystosowany do pracy lokalnej bez konieczności stałego połączenia z internetem po pobraniu zasobów:
 
-* **Katalog bazowy:** domyślnie `/media/internet/Ariva_dysk/argos` (do dostosowania w `napisy.sh`, `napisy_gui.py`, `lektor_tts.py` oraz `lektor_tts_d.py`).
+* **Katalog bazowy:** domyślnie `/media/internet/Ariva_dysk/argos` (do dostosowania w `napisy.sh`, `napisy_gui.py`,
+`lektor_tts.py` oraz `lektor_tts_d.py`).
 * **Lokalne katalogi cache i plików roboczych:**
   * `XDG_DATA_HOME` → `.../data` (pakiety Argos Translate)
   * `HF_HOME` → `.../huggingface` (modele Faster-Whisper)
@@ -70,8 +71,10 @@ Projekt jest przystosowany do pracy lokalnej bez konieczności stałego połącz
   * `TMPDIR` oraz `PIP_CACHE_DIR` → `.../tmp` oraz `.../pip_cache`
   * `piper_voices/` → modele głosowe Piper (`*.onnx`)
   * `robocze/` → katalogi zadań z `manifest.json`, kawałkami audio i wynikami separacji
-* **Kontrola dostępu do sieci:** zmienne `HF_HUB_OFFLINE=1` i `TRANSFORMERS_OFFLINE=1` wymuszają tryb offline[cite: 3, 4], a tymczasowe przełączenie na tryb online następuje tylko przy brakującym modelu, gdy wykryte jest połączenie z internetem[cite: 4].
-* **Logi i stan GUI:** ustawienia zapisywane są w `napisy_settings.json`, historia ścieżek w `recent_files.json`, a przebieg pracy i pomiary CPU/RAM (`psutil`) w `napisy.log`[cite: 4].
+* **Kontrola dostępu do sieci:** zmienne `HF_HUB_OFFLINE=1` i `TRANSFORMERS_OFFLINE=1` wymuszają tryb offline[cite: 3, 4],
+a tymczasowe przełączenie na tryb online następuje tylko przy brakującym modelu, gdy wykryte jest połączenie z internetem[cite: 4].
+* **Logi i stan GUI:** ustawienia zapisywane są w `napisy_settings.json`, historia ścieżek w `recent_files.json`,
+a przebieg pracy i pomiary CPU/RAM (`psutil`) w `napisy.log`[cite: 4].
 
 ---
 
